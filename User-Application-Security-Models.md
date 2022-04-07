@@ -44,7 +44,8 @@ _Note_: the "value" must match exactly the name of the stream (case sensitive)
 **Actions:** Read  
 **Conditions:** (user.stream=resource.name)  
 **Context:** Only in Hub  
-  
+<img src="https://github.com/eraliod/Qlik-Resources/blob/master/Article%20Images/UDR_Stream.png" width="50%">
+
 _Result:_
 - user1 will be able to see stream1 and stream2 and all applications inside of those streams
 - user2 will be able to see stream1 and all applications inside of that stream
@@ -95,7 +96,8 @@ Since we are now required to specify the name of each application for each user,
 **Actions:** Read  
 **Conditions:** (resource.stream.name="Everyone" or (resource.stream.name="Monitoring apps" and (user.roles="RootAdmin" or user.roles="ContentAdmin" or user.roles="SecurityAdmin" or user.roles="DeploymentAdmin" or user.roles="AuditAdmin")))  
 **Context:** Only in Hub  
-
+<img src="https://github.com/eraliod/Qlik-Resources/blob/master/Article%20Images/UDR_CommonApps.png" width="45%">
+  
 _Result:_
 - user1 will be able to see app1 and app2 within stream1
 - user2 will be able to see app1 within stream1
@@ -122,7 +124,8 @@ This method relies on the practice of maintaining one "Production" stream, and o
 **Resource Filter:** DataConnection_*,ReloadTask_*,Stream_*,User_*,App_*  
 **Actions:** Read, Publish, Duplicate  
 **Conditions:** resource.@Project=user.@Project or (resource.resourceType="App" and resource.stream.@Project = user.@Project)  
-
+<img src="https://github.com/eraliod/Qlik-Resources/blob/master/Article%20Images/UDR_Project.png" width="45%">
+  
 3. Remember to tie in all of these elements by adding this custom property to each resource.  
   
 * Go to Users, find the developer involved in the project, edit > add custom property  
