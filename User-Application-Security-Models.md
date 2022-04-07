@@ -13,7 +13,7 @@ In short, the UDC consists of two sets of data:
 - A list of users (userid, name)  
 - A list of user attributes in a key-value pair format (userid, type, value)  
 This information can be brought in from multiple types of sources (Active Directory, SQL DB, Excel File, etc...)  
-More information regarding the setup of UDC is available in the Qlik manual: https://help.qlik.com/en-US/sense-admin/November2019/Subsystems/DeployAdministerQSE/Content/Sense_DeployAdminister/QSEoW/Administer_QSEoW/Managing_QSEoW/user-directory-connectors-overview.htm
+More information regarding the setup of UDC is available in the [Qlik manual](https://help.qlik.com/en-US/sense-admin/November2019/Subsystems/DeployAdministerQSE/Content/Sense_DeployAdminister/QSEoW/Administer_QSEoW/Managing_QSEoW/user-directory-connectors-overview.htm)
 
 The result of correctly setting up a UDC is that users will be imported with attributes based on key-value pairs.
 For the models below, I have set up the following example
