@@ -87,6 +87,7 @@ This first rule replaces the "Stream" rule you disabled in the prior step. There
 **Actions:** Read  
 **Conditions:** (resource.resourcetype = "App" and resource.stream.HasPrivilege("read") **and user.app = resource.name**) or ((resource.resourcetype = "App.Object" and resource.published ="true" and resource.objectType != "app_appscript" and resource.objectType != "loadmodel") and resource.app.stream.HasPrivilege("read"))  
 **Context:** Both in hub and QMC  
+<img src="https://github.com/eraliod/Qlik-Resources/blob/master/Article%20Images/UDR_App.png" width="50%">
   
 Since we are now required to specify the name of each application for each user, I find it beneficial to create a simple rule that grants access to the contents of common streams such as "Everyone" and (for admins only) "Monitoring Apps" without the need to maintain a name-user list.  
   
